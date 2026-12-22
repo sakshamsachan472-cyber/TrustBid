@@ -1,1 +1,7 @@
-
+Name: Saksham
+College: Manipal University Jaipur
+Roll Number: 261450214084
+Branch: BCA
+Year: 1st year
+GitHub Username: sakshamsachan472-cyber
+One Line About Yourself: 1st-year BCA student at Manipal University Jaipur exploring JavaScript and open-source development.
